@@ -4,7 +4,7 @@ import os
 import sys
 
 alpine_versions = [
-    "3.24",
+    "3.25",
 ]
 
 glibc_version = "2.44"

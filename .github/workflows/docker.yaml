@@ -17,11 +17,11 @@ jobs:
       matrix:
         include:
 #VERSIONS
-          - name: alpine3.24-glibc2.44
-            context: 3.24
+          - name: alpine3.25-glibc2.44
+            context: 3.25
             platforms: linux/amd64,linux/arm64
             tags: |
-              3.24-glibc2.44
+              3.25-glibc2.44
 #VERSIONS
     name: ${{ matrix.name }}
     steps:
